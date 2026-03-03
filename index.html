@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>PASS QA 딥링크 포털</title>
+    <style>
+        /* 기본 디자인(메이크업) 세팅 */
+        :root {
+            --primary-color: #E60000; /* 통신사/PASS 느낌의 레드 */
+            --bg-color: #f4f5f7;
+            --text-color: #333333;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent; /* 모바일 터치 시 깜빡임 제거 */
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 상단 헤더 (앱 타이틀바 느낌) */
+        header {
+            width: 100%;
+            background-color: var(--card-bg);
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+            position: sticky;
+            top: 0;
+        }
+
+        header h1 {
+            font-size: 20px;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        /* 내용이 들어갈 가운데 컨테이너 */
+        .container {
+            width: 100%;
+            max-width: 480px; /* 스마트폰 화면에 꽉 차게 */
+            padding: 0 20px;
+            flex-grow: 1;
+        }
+
+        /* 안내 문구 박스 */
+        .info-box {
+            background-color: #eef2ff;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 14px;
+            color: #4f46e5;
+            line-height: 1.5;
+        }
+
+        /* 예쁜 딥링크 버튼 디자인 */
+        .link-btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            background-color: var(--card-bg);
+            padding: 18px 20px;
+            margin-bottom: 12px;
+            border-radius: 15px; /* 모서리를 둥글게 */
+            text-decoration: none;
+            color: var(--text-color);
+            font-size: 16px;
+            font-weight: 600;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+            transition: transform 0.1s, background-color 0.1s;
+            border: 1px solid #eaeaea;
+        }
+
+        /* 버튼 눌렀을 때 꾹 눌리는 애니메이션 효과 */
+        .link-btn:active {
+            transform: scale(0.97);
+            background-color: #f9f9f9;
+        }
+
+        .icon {
+            font-size: 22px;
+            margin-right: 12px;
+        }
+
+        .btn-content {
+            display: flex;
+            align-items: center;
+        }
+
+        .arrow {
+            color: #cccccc;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* 하단 꼬리말 */
+        footer {
+            margin-top: auto;
+            padding: 20px;
+            font-size: 12px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>📱 PASS QA 딥링크 포털</h1>
+    </header>
+
+    <div class="container">
+        <div class="info-box">
+            💡 <b>QA 테스트 안내</b><br>
+            스마트폰에서 아래 버튼을 누르면<br>해당 PASS 앱 화면으로 즉시 연결
+        </div>
+
+        <a href="https://passadd-qa.minwise.co.kr/pass/bridge/link/add/A042" class="link-btn">
+            <div class="btn-content"><span class="icon">🏠</span> 주민등록증</div>
+            <span class="arrow">›</span>
+        </a>
+
+        <a href="https://passadd-qa.minwise.co.kr/pass/bridge/link/add/A102" class="link-btn">
+            <div class="btn-content"><span class="icon">📄</span> PASS인증서</div>
+            <span class="arrow">›</span>
+        </a>
+
+        <a href="https://passadd-qa.minwise.co.kr/pass/bridge/link/add/A064" class="link-btn">
+            <div class="btn-content"><span class="icon">🪪</span> 일상플러스</div>
+            <span class="arrow">›</span>
+        </a>
+
+        <a href="https://passadd-qa.minwise.co.kr/pass/bridge/link/add/A044" class="link-btn">
+            <div class="btn-content"><span class="icon">🎁</span> 스마트티켓</div>
+            <span class="arrow">›</span>
+        </a>
+
+    </div>
+
+    <footer>
+        QA Team Internal Portal • Custom Developed
+    </footer>
+
+</body>
+</html>
